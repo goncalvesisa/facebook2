@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postar Conteúdo</title>
+    <style>
+        body {
+            background: #f0f2f5;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            width: 400px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+
+        label {
+            font-weight: bold;
+            color: #1c1e21;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            padding: 8px;
+            border: 1px solid #ccd0d5;
+            border-radius: 8px;
+            resize: none;
+            font-size: 14px;
+        }
+
+        input[type="file"] {
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #1877f2; /* Azul Facebook */
+            color: white;
+            font-size: 16px;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #145dbf;
+        }
+    </style>
+</head>
+<body>
+    <form action="https://sua-api.com/api/posts" method="post" enctype="multipart/form-data">
+        <label for="Texto">Seu Post:</label>
+        <textarea name="Texto" id="Texto"></textarea><br><br>
+
+        <label for="Imagens">Selecione Imagens:</label>
+        <input type="file" name="Imagens" id="Imagens" multiple><br><br>
+
+        <button type="submit">Publicar</button>
+    </form>
+</body>
+</html>
